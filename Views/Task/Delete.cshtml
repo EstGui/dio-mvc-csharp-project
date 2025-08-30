@@ -1,0 +1,40 @@
+@model TaskManagerMVC.Models.Task
+
+@{
+    ViewData["Title"] = "Remove Task";
+}
+
+<h1 style="color: red;">Are You Sure About Deleting This Task?</h1>
+
+<hr>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(x => x.Name)
+        </dt>
+        <dt class="col-sm-10">
+            @Html.DisplayFor(x => x.Name)
+        </dt>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(x => x.Description)
+        </dt>
+        <dt class="col-sm-10">
+            @Html.DisplayFor(x => x.Description)
+        </dt>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(x => x.Date)
+        </dt>
+        <dt class="col-sm-10">
+            @Html.DisplayFor(x => x.Date)
+        </dt>
+    </dl>
+</div>
+
+
+<form asp-action="Delete">
+    <input type="submit" value="Delete" class="btn btn-danger"/>
+</form>
+
+<br>
+<a asp-action="Index">Back</a> 
